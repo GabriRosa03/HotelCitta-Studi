@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Città Studi Milano - Eleganza e Comfort</title>
+    <meta name="description"
+        content="L'Hotel Città Studi si trova vicino al polo universitario di Milano. Offre camere confortevoli e un'atmosfera elegante.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-hotel" style="color: var(--accent);"></i>
+                Città Studi
+            </a>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="hotel.html">L'Hotel & Camere</a></li>
+                    <li><a href="contact.html">Contatti</a></li>
+                    <li><a href="contact.html" class="btn btn-primary" style="color: white !important;">Prenota Ora</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section with Split Layout -->
+    <style>
+        .hero {
+            position: relative;
+            padding-top: 120px;
+            /* Offset for header */
+            padding-bottom: 4rem;
+            background: linear-gradient(135deg, var(--bg-main) 0%, #e2e8f0 100%);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-container {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 4rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content {
+            flex: 1 1 400px;
+            animation: slideInLeft 1s ease-out forwards;
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .hero-subtitle {
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        .hero h1 {
+            color: var(--primary);
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.15;
+        }
+
+        .hero-desc {
+            font-size: 1.1rem;
+            margin-bottom: 2.5rem;
+            color: var(--text-muted);
+            max-width: 90%;
+        }
+
+        .hero-image-wrapper {
+            flex: 1 1 400px;
+            position: relative;
+            animation: slideInRight 1s ease-out forwards;
+        }
+
+        /* Decorative element behind image */
+        .hero-image-wrapper::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            bottom: -20px;
+            left: 20px;
+            right: -20px;
+            background: var(--accent);
+            border-radius: 20px;
+            z-index: -1;
+            opacity: 0.3;
+        }
+
+        .hero-img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px -10px rgba(26, 54, 93, 0.3);
+            object-fit: cover;
+            aspect-ratio: 4/3;
+        }
+
+        @media (max-width: 992px) {
+            .hero {
+                padding-top: 100px;
+                padding-bottom: 3rem;
+            }
+
+            .hero-container {
+                gap: 3rem;
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-content {
+                align-items: center;
+                display: flex;
+                flex-direction: column;
+                flex: none;
+                width: 100%;
+            }
+
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-desc {
+                max-width: 100%;
+                font-size: 1rem;
+                margin-bottom: 2rem;
+            }
+
+            .hero-image-wrapper {
+                flex: none;
+                width: 90%;
+                max-width: 500px;
+                margin: 0 auto;
+            }
+
+            /* Center the decorative element on mobile */
+            .hero-image-wrapper::before {
+                top: -10px;
+                bottom: -10px;
+                left: -10px;
+                right: -10px;
+                transform: scale(1.05);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-container {
+                gap: 2rem;
+            }
+
+            .hero-image-wrapper {
+                width: 100%;
+            }
+        }
+    </style>
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <p class="hero-subtitle">Benvenuti a Milano</p>
+                <h1>Il tuo soggiorno nel cuore della città</h1>
+                <p class="hero-desc">L'Hotel Città Studi offre un'ospitalità raffinata vicino al polo universitario.
+                    Perfetto per soggiorni d'affari o vacanze, con un servizio attento a ogni dettaglio.</p>
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <a href="hotel.html" class="btn btn-primary">Scopri le Camere</a>
+                    <a href="#about" class="btn btn-outline">L'Hotel</a>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <img src="images/entrata.png" alt="Ingresso Hotel Città Studi" class="hero-img"
+                    style="background:#cbd5e1;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduce Section -->
+    <style>
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .feature-box {
+            text-align: center;
+            padding: 3rem 2rem;
+            background: var(--bg-card);
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .feature-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+            border-bottom: 3px solid var(--accent);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            opacity: 0.9;
+        }
+    </style>
+    <section id="about" class="py-5" style="background-color: var(--bg-card);">
+        <div class="container" style="padding: 4rem 20px;">
+            <div class="section-title">
+                <h2>Ospitalità Italiana</h2>
+                <p>Dal 2013, ci dedichiamo a rendere il vostro soggiorno indimenticabile, curando ogni aspetto per
+                    garantirvi il massimo del comfort e della tranquillità.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-box">
+                    <i class="fa-solid fa-bed feature-icon"></i>
+                    <h3>Camere Confortevoli</h3>
+                    <p class="card-text mt-4" style="margin-top: 1rem;">45 camere dotate di bagno privato, aria
+                        condizionata, TV e Wi-Fi gratuito per garantirti il miglior riposo.</p>
+                </div>
+                <div class="feature-box">
+                    <i class="fa-solid fa-mug-hot feature-icon"></i>
+                    <h3>Sala Colazione</h3>
+                    <p class="card-text mt-4" style="margin-top: 1rem;">Inizia la giornata con un'ampia scelta dolce e
+                        salata nella nostra luminosa sala, sempre a disposizione.</p>
+                </div>
+                <div class="feature-box">
+                    <i class="fa-solid fa-location-dot feature-icon"></i>
+                    <h3>Posizione Strategica</h3>
+                    <p class="card-text mt-4" style="margin-top: 1rem;">Situato nel vivace quartiere di Città Studi, ben
+                        collegato con metropolitana e mezzi di superficie.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mini Gallery / Teaser -->
+    <section class="py-5">
+        <div class="container" style="padding: 4rem 20px;">
+            <div class="section-title">
+                <h2>I Nostri Spazi</h2>
+                <p>Ambienti eleganti pensati per il tuo relax</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <!-- Placeholder image -->
+                        <img src="images/hall.jpg" alt="Hall dell'Hotel" class="card-img"
+                            style="background: #cbd5e1; object-fit: cover;">
+
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">La Hall & Reception</h3>
+                        <p class="card-text">Un ambiente accogliente per i vostri momenti di pausa e per ogni
+                            informazione, con servizio bar aperto 24 ore.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img-wrapper" style="position: relative;">
+                        <!-- Placeholder image -->
+                        <img src="images/room-preview.png" alt="Camera" class="card-img"
+                            style="background: #cbd5e1; object-fit: cover;">
+
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Le Nostre Camere</h3>
+                        <p class="card-text">Soluzioni singole, doppie o matrimoniali, perfette per ogni esigenza di
+                            soggiorno.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img-wrapper" style="position: relative;">
+                        <!-- Placeholder image -->
+                        <img src="images/meeting.png" alt="Sala Meeting" class="card-img"
+                            style="background: #cbd5e1; object-fit: cover;">
+
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Sala Meeting & TV</h3>
+                        <p class="card-text">Mettiamo a disposizione una saletta appartata per piccole riunioni o per
+                            rilassarsi guardando la TV.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center" style="margin-top: 3.5rem;">
+                <a href="hotel.html" class="btn btn-primary">Vedi Tutti i Dettagli</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <style>
+        .amenity-card {
+            background: var(--bg-card);
+            border-radius: 8px;
+            padding: 2rem 1.5rem;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .amenity-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            border-color: var(--accent);
+        }
+
+        .amenity-icon-wrapper {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1.5rem;
+            background: rgba(26, 54, 93, 0.05);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .amenity-card:hover .amenity-icon-wrapper {
+            background: var(--primary);
+        }
+
+        .amenity-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            transition: var(--transition);
+        }
+
+        .amenity-card:hover .amenity-icon {
+            color: white;
+        }
+
+        .amenity-title {
+            font-size: 1.25rem;
+            margin-bottom: 0.75rem;
+            color: var(--primary);
+            font-family: var(--font-heading);
+            font-weight: 700;
+        }
+
+        .amenity-title i {
+            font-size: 0.9rem;
+            color: var(--accent);
+            margin-right: 8px;
+        }
+
+        .amenity-desc {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+    </style>
+    <section class="py-5" style="background-color: var(--bg-main);">
+        <div class="container" style="padding: 2rem 20px 4rem;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem;">
+
+                <div class="amenity-card">
+                    <div class="amenity-icon-wrapper">
+                        <i class="fa-solid fa-wifi amenity-icon"></i>
+                    </div>
+                    <div class="amenity-title"><i class="fa-solid fa-chevron-right"></i> Free Wi-Fi</div>
+                    <p class="amenity-desc">Rete Wi-Fi disponibile in tutte le camere dell'albergo.</p>
+                </div>
+
+                <div class="amenity-card">
+                    <div class="amenity-icon-wrapper">
+                        <i class="fa-solid fa-square-parking amenity-icon"></i>
+                    </div>
+                    <div class="amenity-title"><i class="fa-solid fa-chevron-right"></i> Parcheggio</div>
+                    <p class="amenity-desc">Garage esterno convenzionato, custodito, situato a pochi metri dall'Hotel.
+                    </p>
+                </div>
+
+                <div class="amenity-card">
+                    <div class="amenity-icon-wrapper">
+                        <i class="fa-solid fa-plane amenity-icon"></i>
+                    </div>
+                    <div class="amenity-title"><i class="fa-solid fa-chevron-right"></i> Aeroporto</div>
+                    <p class="amenity-desc">A pochi minuti dall'aeroporto di Linate. Comodamente raggiungibile.</p>
+                </div>
+
+                <div class="amenity-card">
+                    <div class="amenity-icon-wrapper">
+                        <i class="fa-solid fa-paw amenity-icon"></i>
+                    </div>
+                    <div class="amenity-title"><i class="fa-solid fa-chevron-right"></i> Animali</div>
+                    <p class="amenity-desc">Si accettano piccoli cani e gatti. Segnalalo alla prenotazione.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Hotel Città Studi ***</h3>
+                    <p style="color: rgba(255,255,255,0.7); margin-bottom: 1rem;">La tua casa lontano da casa a Milano.
+                        Ospitalità, comfort ed eleganza.</p>
+                    <div style="display: flex; gap: 15px; font-size: 1.5rem;">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Contatti</h3>
+                    <ul>
+                        <li><i class="fa-solid fa-phone" style="margin-right: 10px; width: 20px;"></i> (+39) 02.744666
+                        </li>
+                        <li><i class="fa-solid fa-phone" style="margin-right: 10px; width: 20px;"></i> (+39) 02.744620
+                        </li>
+                        <li><i class="fa-solid fa-envelope" style="margin-right: 10px; width: 20px;"></i>
+                            info@hotelcittastudi.it</li>
+                        <li><i class="fa-solid fa-location-dot" style="margin-right: 10px; width: 20px;"></i> Via Cesare
+                            Saldini 24, Milano</li>
+                    </ul>
+                </div>
+                <div class="footer-col" style="justify-self: center;">
+                    <h3>Link Utili</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="hotel.html">Camere & Servizi</a></li>
+                        <li><a href="contact.html">Prenotazioni</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy;
+                <script>document.write(new Date().getFullYear())</script> Hotel Città Studi | P.I./C.F. 09777200966.<br>
+                Tutti i diritti riservati.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

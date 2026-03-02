@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatti e Prenotazioni | Hotel Città Studi Milano</title>
+    <meta name="description"
+        content="Contatta l'Hotel Città Studi per prenotazioni, informazioni o richieste speciali. Posizione strategica vicino al polo universitario.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-hotel" style="color: var(--accent);"></i>
+                Città Studi
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="hotel.html">L'Hotel & Camere</a></li>
+                    <li><a href="contact.html" class="active">Contatti</a></li>
+                    <li><a href="contact.html" class="btn btn-primary" style="color: white !important;">Prenota Ora</a>
+                    </li>
+                </ul>
+            </nav>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header"
+        style="background: linear-gradient(rgba(26, 54, 93, 0.8), rgba(26, 54, 93, 0.8)), url('images/contact-hero.jpg') center/cover;">
+        <div class="container">
+            <h1>Contattaci</h1>
+            <p>Siamo a tua disposizione per informazioni, preventivi o prenotazioni. Sentiti libero di contattarci.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-top: 3rem;
+        }
+
+        .contact-info-box {
+            background: var(--bg-card);
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-icon {
+            font-size: 1.5rem;
+            color: var(--primary);
+            width: 50px;
+            height: 50px;
+            background: rgba(26, 54, 93, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: var(--transition);
+        }
+
+        .contact-method:hover .contact-icon {
+            background: var(--primary);
+            color: white;
+        }
+
+        .contact-detail h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-detail p {
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        /* Form */
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(26, 54, 93, 0.1);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 450px;
+            border-radius: 12px;
+            overflow: hidden;
+            background: #cbd5e1;
+            position: relative;
+            margin-top: 4rem;
+        }
+
+        @media (max-width: 900px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+    </style>
+
+    <section class="py-5" style="margin-top: 2rem;">
+        <div class="container">
+            <div class="contact-grid">
+
+                <!-- Information -->
+                <div class="contact-info-box">
+                    <h2 style="font-size: 2rem; margin-bottom: 2rem; font-family: var(--font-heading);">Informazioni
+                    </h2>
+
+                    <div class="contact-method">
+                        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="contact-detail">
+                            <h3>Indirizzo</h3>
+                            <p>Via Cesare Saldini 24<br>20133 Milano, Italia</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-method">
+                        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="contact-detail">
+                            <h3>Telefono / Fax</h3>
+                            <p>Tel: (+39) 02.744666<br>Tel: (+39) 02.744620</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-method">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="contact-detail">
+                            <h3>Email</h3>
+                            <p>info@hotelcittastudi.it</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 3rem;">
+                        <h3 style="margin-bottom: 1rem; color: var(--primary);">Lingue Parlate</h3>
+                        <div style="display: flex; gap: 15px;">
+                            <span
+                                style="padding: 5px 12px; background: #e2e8f0; border-radius: 20px; font-weight: 600; font-size: 0.85rem;">🇮🇹
+                                Italiano</span>
+                            <span
+                                style="padding: 5px 12px; background: #e2e8f0; border-radius: 20px; font-weight: 600; font-size: 0.85rem;">🇬🇧
+                                English</span>
+                            <span
+                                style="padding: 5px 12px; background: #e2e8f0; border-radius: 20px; font-weight: 600; font-size: 0.85rem;">🇫🇷
+                                Français</span>
+                            <span
+                                style="padding: 5px 12px; background: #e2e8f0; border-radius: 20px; font-weight: 600; font-size: 0.85rem;">🇩🇪
+                                Deutsch</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Form -->
+                <div class="contact-info-box">
+                    <h2 style="font-size: 2rem; margin-bottom: 2rem; font-family: var(--font-heading);">Richiedi
+                        Disponibilità</h2>
+
+                    <form action="#" method="POST"
+                        onsubmit="event.preventDefault(); alert('Questa è una demo del form.');">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <div class="form-group">
+                                <label class="form-label" for="name">Nome e Cognome</label>
+                                <input type="text" id="name" class="form-control" required
+                                    placeholder="Es. Mario Rossi">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="email">Email</label>
+                                <input type="email" id="email" class="form-control" required
+                                    placeholder="mario@mail.com">
+                            </div>
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <div class="form-group">
+                                <label class="form-label" for="checkin">Arrivo / Check-in</label>
+                                <input type="date" id="checkin" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="checkout">Partenza / Check-out</label>
+                                <input type="date" id="checkout" class="form-control">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="rooms">Tipologia Camera</label>
+                            <select id="rooms" class="form-control">
+                                <option value="">--- Seleziona ---</option>
+                                <option value="singola">Camera Singola</option>
+                                <option value="doppia">Camera Doppia</option>
+                                <option value="matrimoniale">Camera Matrimoniale</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="message">Messaggio Integrativo</label>
+                            <textarea id="message" class="form-control"
+                                placeholder="Inserisci qui altre richieste (es. lettino aggiuntivo, orario di arrivo...)."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary"
+                            style="width: 100%; border: none; font-size: 1rem; padding: 15px;">Invia Richiesta</button>
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- Map -->
+            <div class="map-container">
+                <div
+                    style="position: absolute; top:50%; left:50%; transform:translate(-50%, -50%); text-align: center; color: var(--primary);">
+                    <i class="fa-solid fa-map-location-dot" style="font-size: 4rem; opacity: 0.5;"></i>
+                    <p style="margin-top: 1rem; font-weight: 600;">(Mappa di Google Maps - Embed Iframe qui)</p>
+                    <p style="font-size: 0.9rem; color: #64748b;">Via Cesare Saldini 24, Milano</p>
+                </div>
+                <!-- You can paste the real google maps iframe here replacing the div above -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Hotel Città Studi ***</h3>
+                    <p style="color: rgba(255,255,255,0.7); margin-bottom: 1rem;">La tua casa lontano da casa a Milano.
+                        Ospitalità, comfort ed eleganza.</p>
+                    <div style="display: flex; gap: 15px; font-size: 1.5rem;">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Contatti</h3>
+                    <ul>
+                        <li><i class="fa-solid fa-phone" style="margin-right: 10px; width: 20px;"></i> (+39) 02.744666
+                        </li>
+                        <li><i class="fa-solid fa-phone" style="margin-right: 10px; width: 20px;"></i> (+39) 02.744620
+                        </li>
+                        <li><i class="fa-solid fa-envelope" style="margin-right: 10px; width: 20px;"></i>
+                            info@hotelcittastudi.it</li>
+                        <li><i class="fa-solid fa-location-dot" style="margin-right: 10px; width: 20px;"></i> Via Cesare
+                            Saldini 24, Milano</li>
+                    </ul>
+                </div>
+                <div class="footer-col" style="justify-self: center;">
+                    <h3>Link Utili</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="hotel.html">Camere & Servizi</a></li>
+                        <li><a href="contact.html">Prenotazioni</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy;
+                <script>document.write(new Date().getFullYear())</script> Hotel Città Studi | P.I./C.F. 09777200966.<br>
+                Tutti i diritti riservati.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

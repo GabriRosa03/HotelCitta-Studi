@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Hotel e le Camere | Hotel Città Studi Milano</title>
+    <meta name="description"
+        content="Scopri le nostre camere e i servizi offerti dall'Hotel Città Studi. Camere singole, doppie, matrimoniali, sala TV e sala riunioni.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-hotel" style="color: var(--accent);"></i>
+                Città Studi
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="hotel.html" class="active">L'Hotel & Camere</a></li>
+                    <li><a href="contact.html">Contatti</a></li>
+                    <li><a href="contact.html" class="btn btn-primary" style="color: white !important;">Prenota Ora</a>
+                    </li>
+                </ul>
+            </nav>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header"
+        style="background: linear-gradient(rgba(26, 54, 93, 0.8), rgba(26, 54, 93, 0.8)), url('images/rooms-hero.jpg') center/cover;">
+        <div class="container">
+            <h1>Le Nostre Camere</h1>
+            <p>Comfort, tranquillità e tutti i servizi necessari per un soggiorno di qualità a Milano.</p>
+        </div>
+    </section>
+
+    <!-- Introduce the Rooms -->
+    <style>
+        .room-type {
+            display: flex;
+            align-items: stretch;
+            background: var(--bg-card);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+            margin-bottom: 4rem;
+        }
+
+        .room-type:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .room-gallery {
+            flex: 1 1 50%;
+            min-height: 350px;
+            position: relative;
+        }
+
+        .room-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        .room-info {
+            flex: 1 1 50%;
+            padding: 4rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .room-title {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .room-amenities {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .room-amenities li {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .room-amenities i {
+            color: var(--accent);
+        }
+
+        @media (max-width: 900px) {
+
+            .room-type,
+            .room-type:nth-child(even) {
+                flex-direction: column;
+            }
+
+            .room-gallery {
+                min-height: 250px;
+            }
+
+            .room-info {
+                padding: 2rem;
+            }
+        }
+    </style>
+
+    <section class="py-5" style="margin-top: 2rem;">
+        <div class="container">
+
+            <div class="section-title text-start mb-4" style="text-align: left; margin-bottom: 4rem;">
+                <p
+                    style="color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 2px; margin-left: 0;">
+                    L'Hotel dispone di 45 camere</p>
+                <h2 style="margin-left: 0; text-align: left;">Scegli la soluzione perfetta per te</h2>
+                <p style="margin-left: 0; padding-top: 1rem;">Tutte le nostre camere sono dotate di bagno o doccia,
+                    servizi privati, asciugacapelli, shampoo, TV color, telefono diretto e aria condizionata regolabile.
+                </p>
+            </div>
+
+            <!-- Single & Double Rooms -->
+            <div class="room-type">
+                <div class="room-gallery">
+                    <img src="images/camera-singola.png" alt="Camera Singola e Doppia" class="room-img"
+                        style="background:#cbd5e1;">
+
+                </div>
+                <div class="room-info">
+                    <h3 class="room-title">Camera Singola & Doppia</h3>
+                    <p class="card-text">Accoglienti e funzionali, le nostre camere singole e doppie sono pensate
+                        specificamente per garantire il miglior riposo dopo una lunga giornata di lavoro o di visita
+                        della città.</p>
+                    <ul class="room-amenities">
+                        <li><i class="fa-solid fa-wind"></i> Aria Condizionata</li>
+                        <li><i class="fa-solid fa-wifi"></i> Wi-Fi Gratuito</li>
+                        <li><i class="fa-solid fa-tv"></i> TV Color</li>
+                        <li><i class="fa-solid fa-shower"></i> Bagno Privato</li>
+                    </ul>
+                    <div style="margin-top: 2.5rem;">
+                        <a href="contact.html" class="btn btn-primary">Richiedi Disponibilità</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Matrimonial Rooms -->
+            <div class="room-type">
+                <div class="room-gallery">
+                    <img src="images/camera-matrimoniale.png" alt="Camera Matrimoniale" class="room-img"
+                        style="background:#e2e8f0;">
+
+                </div>
+                <div class="room-info">
+                    <h3 class="room-title">Camera Matrimoniale</h3>
+                    <p class="card-text">Pensi di viaggiare in coppia? Le ampie camere matrimoniali offrono spazio
+                        aggiuntivo e un'atmosfera rilassante, perfette per soggiorni prolungati o vacanze di piacere.
+                    </p>
+                    <ul class="room-amenities">
+                        <li><i class="fa-solid fa-wind"></i> Aria Condizionata</li>
+                        <li><i class="fa-solid fa-wifi"></i> Wi-Fi Gratuito</li>
+                        <li><i class="fa-solid fa-tv"></i> TV Color</li>
+                        <li><i class="fa-solid fa-vault"></i> Cassaforte</li>
+                    </ul>
+                    <div style="margin-top: 2.5rem;">
+                        <a href="contact.html" class="btn btn-primary">Richiedi Disponibilità</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Altri Spazi -->
+    <section class="py-5" style="background-color: var(--primary); color: white;">
+        <div class="container">
+            <div class="section-title">
+                <h2 style="color: white;">Non Solo Camere</h2>
+                <p style="color: rgba(255,255,255,0.8);">Scopri gli spazi dedicati al relax e al lavoro</p>
+                <style>
+                    .section-title h2::after {
+                        background-color: var(--accent);
+                    }
+                </style>
+            </div>
+
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; margin-top: 4rem;">
+                <div style="text-align: center;">
+                    <div
+                        style="width: 120px; height: 120px; border-radius: 50%; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; font-size: 3rem; color: var(--accent);">
+                        <i class="fa-solid fa-mug-saucer"></i>
+                    </div>
+                    <h3 style="color: white; margin-bottom: 1rem; font-size: 1.5rem;">Hall & Sala Colazione</h3>
+                    <p style="color: rgba(255,255,255,0.8);">A disposizione della gentile clientela è sempre attivo il
+                        servizio bar, 24 ore al giorno. Nell'apposita sala i clienti potranno consumare la colazione
+                        scegliendo varie soluzioni possibili, immersi in un ambiente tranquillo.</p>
+                </div>
+
+                <div style="text-align: center;">
+                    <div
+                        style="width: 120px; height: 120px; border-radius: 50%; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; font-size: 3rem; color: var(--accent);">
+                        <i class="fa-solid fa-tv"></i>
+                    </div>
+                    <h3 style="color: white; margin-bottom: 1rem; font-size: 1.5rem;">Sala TV & Riunioni</h3>
+                    <p style="color: rgba(255,255,255,0.8);">All'occorrenza l'Hotel mette a disposizione una saletta
+                        appartata e accogliente ideale per piccole riunioni, incontri informali o semplicemente per
+                        guardare comodamente la TV nei momenti di relax.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Same as index) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Hotel Città Studi ***</h3>
+                    <p style="color: rgba(255,255,255,0.7); margin-bottom: 1rem;">La tua casa lontano da casa a Milano.
+                        Ospitalità, comfort ed eleganza.</p>
+                    <div style="display: flex; gap: 15px; font-size: 1.5rem;">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Contatti</h3>
+                    <ul>
+                        <li><i class="fa-solid fa-phone" style="margin-right: 10px; width: 20px;"></i> (+39) 02.744666
+                        </li>
+                        <li><i class="fa-solid fa-phone" style="margin-right: 10px; width: 20px;"></i> (+39) 02.744620
+                        </li>
+                        <li><i class="fa-solid fa-envelope" style="margin-right: 10px; width: 20px;"></i>
+                            info@hotelcittastudi.it</li>
+                        <li><i class="fa-solid fa-location-dot" style="margin-right: 10px; width: 20px;"></i> Via Cesare
+                            Saldini 24, Milano</li>
+                    </ul>
+                </div>
+                <div class="footer-col" style="justify-self: center;">
+                    <h3>Link Utili</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="hotel.html">Camere & Servizi</a></li>
+                        <li><a href="contact.html">Prenotazioni</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy;
+                <script>document.write(new Date().getFullYear())</script> Hotel Città Studi | P.I./C.F. 09777200966.<br>
+                Tutti i diritti riservati.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
